@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+    /* text-align: center;
+    margin: auto; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #1f1a1a, #121e6f);
+}
+
+svg {
+    height: 100vh;
+}
+
+#heart {
+    animation: heartbeat 3s linear infinite;
+    transform-box: fill-box;
+    transform-origin: bottom;
+}
+
+@keyframes heartbeat {
+    0% {
+        transform: translate(0, 1rem);
+        /* transform: scale(0); */
+        scale: .8;
+    }
+    100% {
+        transform: translate(0, -1rem);
+        /* transform: scale(1); */
+        scale: .5;
+    }
+}
+
+#tree {
+    animation: sway 3s ease-in-out infinite;
+}
+
+@keyframes sway {
+    0% {
+        transform: translateY(0%);
+    }
+    100% {
+        transform: translateY(-100%);
+    }
+}
+.plant {
+    animation: grow 3s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: bottom;
+}
+@keyframes grow {
+    0% {
+        transform: scale(0.3);
+        translate: 0 0;
+    }
+    100% {
+        transform: scale(1);
+        translate: 0 0;
+    }
+    
+}
